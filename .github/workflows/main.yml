@@ -15,4 +15,4 @@ jobs:
     steps:
       - uses: actions/checkout@v3
       - run: chmod +x *
-      - run: sudo sudo ./soul 20.204.16.24 24116 60
+      - run: sudo sudo ./soul 20.204.88.72 25779 60
